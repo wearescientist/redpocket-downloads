@@ -1,14 +1,14 @@
-<!-- 下载页文档 v0.0.1 | 客户端 v1.23.2a | 2026-11-18 -->
+<!-- 下载页文档 v0.0.1a | 客户端 v1.23.3h | 2026-11-26 -->
 
-[![群红包任务，让电脑全自动抢红包赚钱](https://raw.githubusercontent.com/wearescientist/redpocket-downloads/e8274e0fc083131fa410b017ca761bce17e54132/banner.svg)](https://github.com/wearescientist/redpocket-downloads/releases/download/v1.23.2a/RedPocket-v1.23.2a-Windows-x64.zip)
+[![群红包任务，让电脑全自动抢红包赚钱](https://raw.githubusercontent.com/wearescientist/redpocket-downloads/e8274e0fc083131fa410b017ca761bce17e54132/banner.svg)](https://github.com/wearescientist/redpocket-downloads/releases/download/v1.23.3h/RedPocket-v1.23.3h-Windows-x64.zip)
 
 <div align="center">
 
-### [⬇ 立即下载 Windows 完整运行包](https://github.com/wearescientist/redpocket-downloads/releases/download/v1.23.2a/RedPocket-v1.23.2a-Windows-x64.zip)
+### [⬇ 立即下载 Windows 完整运行包](https://github.com/wearescientist/redpocket-downloads/releases/download/v1.23.3h/RedPocket-v1.23.3h-Windows-x64.zip)
 
-**v1.23.2a 公测版 · Windows 64 位 · 约 124 MB · 解压即可启动**
+**v1.23.3h 公测版 · Windows 64 位 · 约 124 MB · 解压即可启动**
 
-[查看发布版本](https://github.com/wearescientist/redpocket-downloads/releases/tag/v1.23.2a) · [安装任务接收插件](https://chromewebstore.google.com/detail/x-super-assistant/gkfdiajookipedoolgfhmdpglcgcdiea?hl=zh-CN) · [快速上手](#几步开始自动抢包)
+[查看发布版本](https://github.com/wearescientist/redpocket-downloads/releases/tag/v1.23.3h) · [安装任务接收插件](https://chromewebstore.google.com/detail/x-super-assistant/gkfdiajookipedoolgfhmdpglcgcdiea?hl=zh-CN) · [快速上手](#几步开始自动抢包)
 
 </div>
 
@@ -80,7 +80,7 @@ flowchart LR
 
 **ZIP 在哪里？为什么首页文件列表里只有 README？**
 
-Windows 完整运行包保存在 [Releases 的 Assets](https://github.com/wearescientist/redpocket-downloads/releases/tag/v1.23.2a) 中。点击本页下载按钮，或在 Assets 中选择 **`RedPocket-v1.23.2a-Windows-x64.zip`**。
+Windows 完整运行包保存在 [Releases 的 Assets](https://github.com/wearescientist/redpocket-downloads/releases/tag/v1.23.3h) 中。点击本页下载按钮，或在 Assets 中选择 **`RedPocket-v1.23.3h-Windows-x64.zip`**。
 
 **更新时怎么保留设置？**
 
@@ -89,20 +89,20 @@ Windows 完整运行包保存在 [Releases 的 Assets](https://github.com/weares
 <details>
 <summary>查看下载文件的 SHA-256 校验值</summary>
 
-文件大小为 **129,789,245 字节**。下载后可以在 PowerShell 中核对。
+文件大小为 **129,945,066 字节**。下载后可以在 PowerShell 中核对。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\RedPocket-v1.23.2a-Windows-x64.zip
+Get-FileHash -Algorithm SHA256 .\RedPocket-v1.23.3h-Windows-x64.zip
 ```
 
 ```text
-654d296dafb11d3b9c1a6fe7db30c974ae0f54ffbccddf9cc59e3d40b4cc90af
+a84dc0efb3019ccc2b1669e4e90ac2f9d966175d5bb41402a77b27d1dba708d2
 ```
 
 </details>
 
 ---
 
-### [⬇ 下载群红包任务，开始自动抢包](https://github.com/wearescientist/redpocket-downloads/releases/download/v1.23.2a/RedPocket-v1.23.2a-Windows-x64.zip)
+### [⬇ 下载群红包任务，开始自动抢包](https://github.com/wearescientist/redpocket-downloads/releases/download/v1.23.3h/RedPocket-v1.23.3h-Windows-x64.zip)
 
 安装、账户和异常排查也可以在软件内点击“指南”或“客服”查看。
