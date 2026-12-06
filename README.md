@@ -1,14 +1,14 @@
-<!-- 下载页文档 v0.0.1a | 客户端 v1.23.3h | 2026-11-26 -->
+<!-- 下载页文档 v0.0.1b | 客户端 v1.23.3i | 2026-12-06 -->
 
-[![群红包任务，让电脑全自动抢红包赚钱](https://raw.githubusercontent.com/wearescientist/redpocket-downloads/e8274e0fc083131fa410b017ca761bce17e54132/banner.svg)](https://github.com/wearescientist/redpocket-downloads/releases/download/v1.23.3h/RedPocket-v1.23.3h-Windows-x64.zip)
+[![群红包任务，让电脑全自动抢红包赚钱](https://raw.githubusercontent.com/wearescientist/redpocket-downloads/e8274e0fc083131fa410b017ca761bce17e54132/banner.svg)](https://github.com/wearescientist/redpocket-downloads/releases/download/v1.23.3i/RedPocket-v1.23.3i-Windows-x64.zip)
 
 <div align="center">
 
-### [⬇ 立即下载 Windows 完整运行包](https://github.com/wearescientist/redpocket-downloads/releases/download/v1.23.3h/RedPocket-v1.23.3h-Windows-x64.zip)
+### [⬇ 立即下载 Windows 完整运行包](https://github.com/wearescientist/redpocket-downloads/releases/download/v1.23.3i/RedPocket-v1.23.3i-Windows-x64.zip)
 
-**v1.23.3h 公测版 · Windows 64 位 · 约 124 MB · 解压即可启动**
+**v1.23.3i 公测版 · Windows 64 位 · 约 124 MB · 解压即可启动**
 
-[查看发布版本](https://github.com/wearescientist/redpocket-downloads/releases/tag/v1.23.3h) · [安装任务接收插件](https://chromewebstore.google.com/detail/x-super-assistant/gkfdiajookipedoolgfhmdpglcgcdiea?hl=zh-CN) · [快速上手](#几步开始自动抢包)
+[查看发布版本](https://github.com/wearescientist/redpocket-downloads/releases/tag/v1.23.3i) · [安装任务接收插件](https://chromewebstore.google.com/detail/x-super-assistant/gkfdiajookipedoolgfhmdpglcgcdiea?hl=zh-CN) · [快速上手](#几步开始自动抢包)
 
 </div>
 
@@ -80,29 +80,33 @@ flowchart LR
 
 **ZIP 在哪里？为什么首页文件列表里只有 README？**
 
-Windows 完整运行包保存在 [Releases 的 Assets](https://github.com/wearescientist/redpocket-downloads/releases/tag/v1.23.3h) 中。点击本页下载按钮，或在 Assets 中选择 **`RedPocket-v1.23.3h-Windows-x64.zip`**。
+Windows 完整运行包保存在 [Releases 的 Assets](https://github.com/wearescientist/redpocket-downloads/releases/tag/v1.23.3i) 中。点击本页下载按钮，或在 Assets 中选择 **`RedPocket-v1.23.3i-Windows-x64.zip`**。
 
 **更新时怎么保留设置？**
 
-先停止并退出旧工具，再将新包完整解压到原程序目录。保留原来的 `config.yaml` 和 `output`，继续使用已有设置和任务记录。
+先退出旧工具并备份原目录。覆盖升级时保留 `config.yaml` 和 `output`，原有设置和任务记录可继续使用。已有非空配置会沿用过去的参数。
+
+**怎样使用新版默认设置？**
+
+将完整运行包解压到新目录，直接启动，重新登录并填写监控群。请保留旧目录，避免同时运行两个版本。新装默认启用快速扫描和头像快抢，活动扫描目标为 280 毫秒，普通点击冷却为 0.35 秒，结果未确认时默认等待 0.5 秒。实际速度受群数量、电脑性能和微信响应影响。
 
 <details>
 <summary>查看下载文件的 SHA-256 校验值</summary>
 
-文件大小为 **129,945,066 字节**。下载后可以在 PowerShell 中核对。
+文件大小为 **129,945,099 字节**。下载后可以在 PowerShell 中核对。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\RedPocket-v1.23.3h-Windows-x64.zip
+Get-FileHash -Algorithm SHA256 .\RedPocket-v1.23.3i-Windows-x64.zip
 ```
 
 ```text
-a84dc0efb3019ccc2b1669e4e90ac2f9d966175d5bb41402a77b27d1dba708d2
+2ab6a7e7d730deb5945fb7bbf543dcd668a0c125007850c141dd077ef0a85f20
 ```
 
 </details>
 
 ---
 
-### [⬇ 下载群红包任务，开始自动抢包](https://github.com/wearescientist/redpocket-downloads/releases/download/v1.23.3h/RedPocket-v1.23.3h-Windows-x64.zip)
+### [⬇ 下载群红包任务，开始自动抢包](https://github.com/wearescientist/redpocket-downloads/releases/download/v1.23.3i/RedPocket-v1.23.3i-Windows-x64.zip)
 
 安装、账户和异常排查也可以在软件内点击“指南”或“客服”查看。
