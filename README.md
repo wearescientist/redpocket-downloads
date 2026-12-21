@@ -1,14 +1,14 @@
-<!-- 下载页文档 v0.0.1c | 客户端 v1.24.0a | 2026-12-09 -->
+<!-- 下载页文档 v0.0.1d | 客户端 v1.29.0a | 2026-12-21 -->
 
-[![群红包任务，让电脑全自动抢红包赚钱](https://raw.githubusercontent.com/wearescientist/redpocket-downloads/e8274e0fc083131fa410b017ca761bce17e54132/banner.svg)](https://github.com/wearescientist/redpocket-downloads/releases/download/v1.24.0a/RedPocket-v1.24.0a-Windows-x64.zip)
+[![群红包任务，让电脑全自动抢红包赚钱](https://raw.githubusercontent.com/wearescientist/redpocket-downloads/e8274e0fc083131fa410b017ca761bce17e54132/banner.svg)](https://github.com/wearescientist/redpocket-downloads/releases/download/v1.29.0a/RedPocket-v1.29.0a-Windows-x64.zip)
 
 <div align="center">
 
-### [⬇ 立即下载 Windows 完整运行包](https://github.com/wearescientist/redpocket-downloads/releases/download/v1.24.0a/RedPocket-v1.24.0a-Windows-x64.zip)
+### [⬇ 立即下载 Windows 完整运行包](https://github.com/wearescientist/redpocket-downloads/releases/download/v1.29.0a/RedPocket-v1.29.0a-Windows-x64.zip)
 
-**v1.24.0a 公测版 · Windows 64 位 · 约 124 MB · 解压即可启动**
+**v1.29.0a 公测版 · Windows 64 位 · 约 125 MiB · 解压即可启动**
 
-[查看发布版本](https://github.com/wearescientist/redpocket-downloads/releases/tag/v1.24.0a) · [安装任务接收插件](https://chromewebstore.google.com/detail/x-super-assistant/gkfdiajookipedoolgfhmdpglcgcdiea?hl=zh-CN) · [快速上手](#几步开始自动抢包)
+[查看发布版本](https://github.com/wearescientist/redpocket-downloads/releases/tag/v1.29.0a) · [安装任务接收插件](https://chromewebstore.google.com/detail/x-super-assistant/gkfdiajookipedoolgfhmdpglcgcdiea?hl=zh-CN) · [快速上手](#几步开始自动抢包)
 
 </div>
 
@@ -34,33 +34,33 @@ flowchart LR
 | **自动盯群** | 持续监控你设置的群聊，发现符合规则的红包任务，支持多个群窗口。 |
 | **自动抢红包** | 通过模拟鼠标打开、领取红包并读取结果，减少反复盯屏和手动点击。 |
 | **自动接续任务** | 识别并保存任务链接，投递给已连接的 X Super Assistant，衔接后续互助流程。 |
-| **收益随时可看** | 首页集中显示今日、昨日收益，以及任务建立、抢到和入队数量。 |
+| **收益随时可看** | 首页显示今日、本周和历史收益与成功任务数。确认领取并成功入队才计入成功任务。 |
 | **按自己的习惯运行** | 可以配置监控群、忽略的发送者、等待时间和夜间策略，也支持手抢辅助入队。 |
 | **连接恢复后继续** | 插件断开时等待，同一接收目标恢复连接后自动继续。 |
 
 ## 打开软件，就能看到任务和收益
 
-左侧看任务，右侧看活跃群、今日和昨日收益。开始、停止、群窗整理等常用操作都集中在首页。
+首页上方显示收益和成功任务数，左侧显示任务进度和通知，右侧显示监控群聊和插件连接状态。
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/wearescientist/redpocket-downloads/e8274e0fc083131fa410b017ca761bce17e54132/interface.webp" width="640" alt="RedPocket 客户端首页，展示任务列表、开始运行、活跃群和今日昨日收益面板">
 </p>
 
-设置页可以统一配置监控群、运行模式和夜间策略。
+在启动检查里选择和整理群窗。高级设置里可以调整运行模式和夜间策略，也可以手动检查更新。
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/wearescientist/redpocket-downloads/e8274e0fc083131fa410b017ca761bce17e54132/settings.webp" width="640" alt="RedPocket 设置界面，展示监控群配置、纯模拟鼠标模式与夜间策略">
 </p>
 
-*以上为客户端界面预览，使用演示配置。*
+*以上为旧版界面演示，当前版本的布局和操作以包内使用说明为准。*
 
 ## 几步开始自动抢包
 
 1. **下载并完整解压。** 点击上方下载按钮，把 ZIP 解压到有写入权限的文件夹，运行根目录的 `群红包任务.exe`。包内已包含运行组件，保留完整目录即可。
 2. **准备微信和插件。** 登录电脑微信，把需要监控的群聊弹出为独立窗口，并保持消息正常显示。安装 X Super Assistant，打开插件的任务接收功能。
-3. **登录工具。** 按软件“指南”完成账户登录，确认账户有可用次数。需要购买时，可以从工具进入账户页查看。
-4. **设置监控范围。** 在设置中填写群名，每行一个，按需要调整忽略名单和夜间策略。自动抢包选择“纯模拟鼠标”。
-5. **检测后开始。** 按指南检测群窗，确认插件已连接，完成首次设置，然后点击“开始运行”。首次出现任务时，核对红包领取和插件接收是否正常。
+3. **启动检查并登录。** 点击「启动检查」，按提示登录。用 OKX 钱包扫码时，在手机上签名后还要点击「授权本次电脑」，等待电脑显示登录成功。
+4. **核对群窗。** 新识别的独立窗口默认勾选，请取消勾选私聊和不需要的群。可以直接整理窗口，选中的窗口请勿最小化。
+5. **开始运行。** 确认剩余次数和插件连接状态。等「开始运行」按钮变绿后点击，首次运行时核对领取记录和插件接收情况。
 
 自动模式会移动鼠标并操作微信。运行时保持群窗口正常显示，也可以按指南使用可选虚拟屏集中摆放群窗。
 
@@ -80,33 +80,33 @@ flowchart LR
 
 **ZIP 在哪里？为什么首页文件列表里只有 README？**
 
-Windows 完整运行包保存在 [Releases 的 Assets](https://github.com/wearescientist/redpocket-downloads/releases/tag/v1.24.0a) 中。点击本页下载按钮，或在 Assets 中选择 **`RedPocket-v1.24.0a-Windows-x64.zip`**。
+Windows 完整运行包保存在 [Releases 的 Assets](https://github.com/wearescientist/redpocket-downloads/releases/tag/v1.29.0a) 中。点击本页下载按钮，或在 Assets 中选择 **`RedPocket-v1.29.0a-Windows-x64.zip`**。
 
 **更新时怎么保留设置？**
 
-先退出旧工具并备份原目录。覆盖升级时保留 `config.yaml` 和 `output`，原有设置和任务记录可继续使用。已有非空配置会沿用过去的参数。
+先退出旧工具并备份原目录。覆盖升级时保留 `config.yaml` 和 `output`，原有设置和任务记录可继续使用。如果自动更新提示拒绝访问，先确认旧程序已经退出，再用本页的 Windows 完整运行包手动升级。
 
 **怎样使用新版默认设置？**
 
-将完整运行包解压到新目录，直接启动，重新登录并填写监控群。请保留旧目录，避免同时运行两个版本。新装默认启用快速扫描和头像快抢，活动扫描目标为 280 毫秒，普通点击冷却为 0.35 秒，结果未确认时默认等待 0.5 秒。实际速度受群数量、电脑性能和微信响应影响。
+将完整运行包解压到新目录，直接启动，重新登录并勾选要监控的群窗。请保留旧目录，避免同时运行两个版本。新装默认启用快速扫描和头像快抢，活动扫描目标为 280 毫秒，普通点击冷却为 0.35 秒，结果未确认时默认等待 0.5 秒。实际速度受群数量、电脑性能和微信响应影响。
 
 <details>
 <summary>查看下载文件的 SHA-256 校验值</summary>
 
-文件大小为 **129,978,639 字节**。下载后可以在 PowerShell 中核对。
+文件大小为 **130,685,939 字节**。下载后可以在 PowerShell 中核对。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\RedPocket-v1.24.0a-Windows-x64.zip
+Get-FileHash -Algorithm SHA256 .\RedPocket-v1.29.0a-Windows-x64.zip
 ```
 
 ```text
-b8c9fd6ad3d5af5f30f742b529d96aee1fbe6bb8cd1b83987b1382ce7b6f8776
+af2974bb0fd513022fccd33a33627a8c97bc3dbe64942a9c46ca6f2261e2004c
 ```
 
 </details>
 
 ---
 
-### [⬇ 下载群红包任务，开始自动抢包](https://github.com/wearescientist/redpocket-downloads/releases/download/v1.24.0a/RedPocket-v1.24.0a-Windows-x64.zip)
+### [⬇ 下载群红包任务，开始自动抢包](https://github.com/wearescientist/redpocket-downloads/releases/download/v1.29.0a/RedPocket-v1.29.0a-Windows-x64.zip)
 
 安装、账户和异常排查也可以在软件内点击“指南”或“客服”查看。
