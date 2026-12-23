@@ -1,14 +1,14 @@
-<!-- 下载页文档 v0.0.1d | 客户端 v1.29.0a | 2026-12-21 -->
+<!-- 下载页文档 v0.0.1e | 客户端 v1.29.2 | 2026-12-23 -->
 
-[![群红包任务，让电脑全自动抢红包赚钱](https://raw.githubusercontent.com/wearescientist/redpocket-downloads/e8274e0fc083131fa410b017ca761bce17e54132/banner.svg)](https://github.com/wearescientist/redpocket-downloads/releases/download/v1.29.0a/RedPocket-v1.29.0a-Windows-x64.zip)
+[![群红包任务，让电脑全自动抢红包赚钱](https://raw.githubusercontent.com/wearescientist/redpocket-downloads/e8274e0fc083131fa410b017ca761bce17e54132/banner.svg)](https://github.com/wearescientist/redpocket-downloads/releases/download/v1.29.2/RedPocket-v1.29.2-Windows-x64.zip)
 
 <div align="center">
 
-### [⬇ 立即下载 Windows 完整运行包](https://github.com/wearescientist/redpocket-downloads/releases/download/v1.29.0a/RedPocket-v1.29.0a-Windows-x64.zip)
+### [⬇ 立即下载 Windows 完整运行包](https://github.com/wearescientist/redpocket-downloads/releases/download/v1.29.2/RedPocket-v1.29.2-Windows-x64.zip)
 
-**v1.29.0a 公测版 · Windows 64 位 · 约 125 MiB · 解压即可启动**
+**v1.29.2 公测版 · Windows 64 位 · 约 125 MiB · 解压即可启动**
 
-[查看发布版本](https://github.com/wearescientist/redpocket-downloads/releases/tag/v1.29.0a) · [安装任务接收插件](https://chromewebstore.google.com/detail/x-super-assistant/gkfdiajookipedoolgfhmdpglcgcdiea?hl=zh-CN) · [快速上手](#几步开始自动抢包)
+[查看发布版本](https://github.com/wearescientist/redpocket-downloads/releases/tag/v1.29.2) · [安装任务接收插件](https://chromewebstore.google.com/detail/x-super-assistant/gkfdiajookipedoolgfhmdpglcgcdiea?hl=zh-CN) · [快速上手](#几步开始自动抢包)
 
 </div>
 
@@ -57,7 +57,7 @@ flowchart LR
 ## 几步开始自动抢包
 
 1. **下载并完整解压。** 点击上方下载按钮，把 ZIP 解压到有写入权限的文件夹，运行根目录的 `群红包任务.exe`。包内已包含运行组件，保留完整目录即可。
-2. **准备微信和插件。** 登录电脑微信，把需要监控的群聊弹出为独立窗口，并保持消息正常显示。安装 X Super Assistant，打开插件的任务接收功能。
+2. **准备微信和插件。** 登录电脑微信，把需要监控的群聊弹出为独立窗口，并保持消息正常显示。安装 X Super Assistant，打开插件侧栏。
 3. **启动检查并登录。** 点击「启动检查」，按提示登录。用 OKX 钱包扫码时，在手机上签名后还要点击「授权本次电脑」，等待电脑显示登录成功。
 4. **核对群窗。** 新识别的独立窗口默认勾选，请取消勾选私聊和不需要的群。可以直接整理窗口，选中的窗口请勿最小化。
 5. **开始运行。** 确认剩余次数和插件连接状态。等「开始运行」按钮变绿后点击，首次运行时核对领取记录和插件接收情况。
@@ -72,7 +72,7 @@ flowchart LR
 
 **一定要用 X Super Assistant 吗？**
 
-完整任务流程需要配合适配插件。安装后还要打开任务接收功能，并确认工具显示已连接。
+完整任务流程需要配合适配插件。安装后打开插件侧栏，并确认工具显示已连接。如仍未连接，请在「高级设置 → 更多」核对服务端口。若之前误改过，点「编辑」输入 18765 并保存。
 
 **可以自己抢，让工具帮忙整理任务吗？**
 
@@ -80,7 +80,7 @@ flowchart LR
 
 **ZIP 在哪里？为什么首页文件列表里只有 README？**
 
-Windows 完整运行包保存在 [Releases 的 Assets](https://github.com/wearescientist/redpocket-downloads/releases/tag/v1.29.0a) 中。点击本页下载按钮，或在 Assets 中选择 **`RedPocket-v1.29.0a-Windows-x64.zip`**。
+Windows 完整运行包保存在 [Releases 的 Assets](https://github.com/wearescientist/redpocket-downloads/releases/tag/v1.29.2) 中。点击本页下载按钮，或在 Assets 中选择 **`RedPocket-v1.29.2-Windows-x64.zip`**。
 
 **更新时怎么保留设置？**
 
@@ -96,17 +96,17 @@ Windows 完整运行包保存在 [Releases 的 Assets](https://github.com/weares
 文件大小为 **130,685,939 字节**。下载后可以在 PowerShell 中核对。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\RedPocket-v1.29.0a-Windows-x64.zip
+Get-FileHash -Algorithm SHA256 .\RedPocket-v1.29.2-Windows-x64.zip
 ```
 
 ```text
-af2974bb0fd513022fccd33a33627a8c97bc3dbe64942a9c46ca6f2261e2004c
+debc1d6924af80840b486759bf09254f8d9d5973f3c99a8f1f997b6b7a9b6bda
 ```
 
 </details>
 
 ---
 
-### [⬇ 下载群红包任务，开始自动抢包](https://github.com/wearescientist/redpocket-downloads/releases/download/v1.29.0a/RedPocket-v1.29.0a-Windows-x64.zip)
+### [⬇ 下载群红包任务，开始自动抢包](https://github.com/wearescientist/redpocket-downloads/releases/download/v1.29.2/RedPocket-v1.29.2-Windows-x64.zip)
 
 安装、账户和异常排查也可以在软件内点击“指南”或“客服”查看。
